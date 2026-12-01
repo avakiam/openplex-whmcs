@@ -4,6 +4,9 @@ The texts for the listing at marketplace.whmcs.com (My Account → Submit a
 Listing). The description is Markdown, without links or images (Marketplace
 rules); the vendor's website and support links come from the Group.
 
+Published at https://marketplace.whmcs.com/product/9329-openplex (approved
+2026-11-30, after the support link was pointed at https://openplex.dev/contact/).
+
 | Field | Value |
 |---|---|
 | Name | OpenPlex |
