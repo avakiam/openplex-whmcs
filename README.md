@@ -4,6 +4,8 @@ A WHMCS provisioning module for [OpenPlex](https://github.com/avakiam/openplex):
 sell hosting on an OpenPlex server and let WHMCS create, suspend and remove the
 accounts as orders are paid, go overdue or are cancelled.
 
+Free on the [WHMCS Marketplace](https://marketplace.whmcs.com/product/9329-openplex).
+
 | WHMCS action | What happens in OpenPlex |
 |---|---|
 | Create | A customer (or reseller) account with the product's limits, and a website for the order's domain |
